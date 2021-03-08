@@ -1,1 +1,1 @@
-# Ekko Project의 wiki 입니다.
+# Ekko Project Wiki 입니다.
